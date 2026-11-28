@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614879.svg)](https://doi.org/10.5281/zenodo.24614879)
+
 # A constructive proof of the sequential orderability conjecture for proper edge colourings
 
 Paper and verification code for a proof of **Conjecture 10 of Gorzkowska and Kwaśny**, *Distinguishing adjacent vertices by ordering edges* ([arXiv:2609.11832](https://arxiv.org/abs/2609.11832)):
@@ -6,7 +8,7 @@ Paper and verification code for a proof of **Conjecture 10 of Gorzkowska and Kwa
 
 Gorzkowska and Kwaśny proved this except for proper d-edge-colourings of 2-connected d-regular graphs with d ∈ {3, 4, 5}. This paper proves it for every 2-connected d-regular graph with d ≥ 3 by a deterministic, polynomial-time construction (which also replaces the Local Lemma argument for d ≥ 6). For d = 3 it uses a short structural lemma: every 2-connected cubic graph contains a non-separating 3-vertex path.
 
-- Paper: [`sequential_orderability_proof.pdf`](sequential_orderability_proof.pdf) (LaTeX source alongside)
+- Paper: [`sequential_orderability_proof.pdf`](sequential_orderability_proof.pdf) (LaTeX source alongside). Preprint on Zenodo: [doi:10.5281/zenodo.24614879](https://doi.org/10.5281/zenodo.24614879)
 - Author: Arun Saha, independent researcher. ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 
 ## Verification code
